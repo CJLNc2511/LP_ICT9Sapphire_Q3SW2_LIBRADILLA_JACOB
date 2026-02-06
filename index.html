@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Q3 Drill 2</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: rgb(138, 197, 180);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    .result-box {
+      margin-top: 20px;
+      font-weight: bold;
+      color: green;
+    }
+
+    .calculator-box {
+  border: 4px solid #333;  
+  background-color: #ff8a8a; 
+  border-radius: 20px;
+  padding: 30px;    
+  max-width: fit-content; 
+  margin: auto;              
+}
+
+    .navbar{
+        border: rgb(131, 196, 198);
+        background-color: white;
+        border-radius: 40px;
+        max-width: 1320px;
+        text-align: center;
+    }
+
+    .h2{
+        text-align: left;
+
+    }
+
+.collapsible {
+  position: left;
+  background-color: #86aeeb;
+  border-color: rgb(0, 0, 0);
+  cursor: pointer;
+  padding: 10px;
+  width: 80%;
+  border: 5px;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  border-radius: 30px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: x-large;
+  text-align: center;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.content {
+  padding: 0 8px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  background-color: #86aeeb;
+}
+
+ .brands {
+    text-align: center;
+    color: black;
+
+ }
+
+  </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-sm navbar-dark
+    bg-dark">
+
+    <div class="container-fluid">
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a href="index.html" target="_self" class="nav-link"> HOME</a>
+
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="about.html" target="_self" class="nav-link"> ABOUT</a>
+
+                        </li>
+
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="text" placeholder="Search">
+                        <button class="btn btn-primary" type="button"> Search </button>
+
+
+                    </form>
+
+
+            </div>
+
+
+    </div>
+
+    </nav>
+
+<br><br>
+
+<div class="calculator-box">
+
+<h2>Want a gaming laptop?</h2>
+
+
+<details>
+  <summary>Click for more info</summary>
+Enter your budget and we will provide recommended stores and brands for you.</details>
+
+<br>
+
+<form>
+  <input type="number" id="num1" placeholder="First number"/>
+  <br>
+  <br>
+  <input type="number" id="num2" placeholder="Second number"/>
+  <br><br>
+  <button type="button" class="btn btn-success" onclick="calculate()">Find</button>
+</form>
+
+<p id="result" class="result-box"></p>
+
+<p id="demo"></p>
+
+<script>
+
+<script>
+let a = 3;
+let x = (100 + 50) * a;
+document.getElementById("demo").innerHTML = x;
+
+</div>
+
+</div>
+
+</script>
+
+<button class="collapsible">Brands</button>
+<div class="content">
+    <br>
+  <h2>Recommended and trusted brands.</h2>
+  
+<br>
+<b> <h4>Acer</h4>
+<br>
+<h4>Asus</h4>
+<br>
+<h4>Lenovo</h4> 
+</div>
+
+
+<button class="collapsible">Store Locations</button>
+<div class="content">
+
+<img src="Villman.png" alt="vill" width="200" height="100">
+
+  <p>Location:
+  Cyberzone, SN City, Fairview Main Building Quirino Highway, Corner Ragolado Hwy</p>
+  
+<img src="Silicon.png" alt="silicon" width="200" height="100">
+
+  <p>Location:
+  SM City North EDSA Annex, I Tunnel Bogo Bantay. Quezon City. Metro Manila</p>
+  </div>
+
+
+</div>
+
+<script>
+var coll = document.getElementsByClassName("collapsible");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.maxHeight){
+      content.style.maxHeight = null;
+    } else {
+      content.style.maxHeight = content.scrollHeight + "px";
+    } 
+  });
+}
+</script>
+
+</div>
+
+
+</body>
+</html>
